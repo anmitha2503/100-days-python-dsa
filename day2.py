@@ -1,5 +1,3 @@
-n = 5
-if n % 2 == 0:
-    print(n)
-else:
-    print(n * 2)
+num1 = 12
+num2 = 5
+print(num1 + num2)
