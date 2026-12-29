@@ -1,10 +1,9 @@
-n = 15
-for i in range(1, n + 1):
-    if i % 15 == 0:
-        print("FizzBuzz")
-    elif i % 3 == 0:
-        print("Fizz")
-    elif i % 5 == 0:
-        print("Buzz")
+n = 14
+steps = 0
+while n > 0:
+    if n % 2 == 0:
+        n = n // 2
     else:
-        print(i)
+        n = n - 1
+    steps = steps + 1
+print(steps)
