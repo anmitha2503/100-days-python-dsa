@@ -1,7 +1,5 @@
-def smallest_even_multiple(n):
-    if n % 2 == 0:
-        return n
-    else:
-        return n * 2
-
-print(smallest_even_multiple(5))
+n = 5
+if n % 2 == 0:
+    print(n)
+else:
+    print(n * 2)
