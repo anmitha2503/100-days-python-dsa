@@ -1,10 +1,10 @@
-def subtract_product_sum(n):
-    product = 1
-    total = 0
-    while n > 0:
-        digit = n % 10
-        product *= digit
-        total += digit
-        n //= 10
-    return product - total
-print(subtract_product_sum(234))
+n = 15
+for i in range(1, n + 1):
+    if i % 15 == 0:
+        print("FizzBuzz")
+    elif i % 3 == 0:
+        print("Fizz")
+    elif i % 5 == 0:
+        print("Buzz")
+    else:
+        print(i)
