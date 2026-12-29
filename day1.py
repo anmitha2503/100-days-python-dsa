@@ -1,4 +1,8 @@
-def sum_numbers(num1, num2):
-    return num1 + num2
+numbers = [12, 5, 27, 9, 3]
+largest = numbers[0]
 
-print(sum_numbers(12, 5))
+for num in numbers:
+    if num > largest:
+        largest = num
+
+print(largest)
